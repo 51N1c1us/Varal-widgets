@@ -4,7 +4,7 @@ App Android para pendurar widgets na tela inicial. Os dois primeiros são **Minh
 
 ## Instalar
 
-1. No celular, abra a [versão mais nova](https://github.com/51N1c1us/Varal-widgets/releases/latest) e baixe o arquivo `.apk`.
+1. No celular, baixe o [Varal 0.4](https://github.com/51N1c1us/Varal-widgets/raw/main/Varal-0.4.apk).
 2. Abra o arquivo e permita a instalação quando o Android pedir.
 3. No Varal, toque em **Quero esse** no widget que você escolher.
 
